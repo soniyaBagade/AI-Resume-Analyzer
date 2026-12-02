@@ -83,3 +83,17 @@ Software Developer | Java Full Stack Development
 ## GitHub Repository
 
 https://github.com/soniyaBagade/AI-Resume-Analyzer
+
+## Application Screenshots
+
+### 1. Homepage
+![Homepage](screenshots/homepage.png)
+
+### 2. Resume Upload
+![Resume Upload](screenshots/resume-upload.png)
+
+### 3. AI Analysis Results
+![AI Analysis Results](screenshots/analysis-results1.png)
+
+### 4. AI Analysis Suggestions
+![AI Analysis Suggestions](screenshots/analysis-results2.png)
